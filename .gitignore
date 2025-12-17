@@ -1,6 +1,4 @@
-/dist/
 /bin/
 
-# Optional: compiled Java classes and jars
 *.class
 *.jar
